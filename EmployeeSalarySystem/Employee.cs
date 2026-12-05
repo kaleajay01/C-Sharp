@@ -1,9 +1,10 @@
 namespace EmployeeSalarySystem;
+
 public abstract class Employee
 {
-    public string Name {get;set;}
-    public int EmployeeId {get;set;}
-    protected decimal Salary {get;set;}
+    public string Name { get; set; }
+    public int EmployeeId { get; set; }
+    protected decimal Salary { get; set; }
     public Employee()
     {
         EmployeeId = 1;
@@ -19,7 +20,7 @@ public abstract class Employee
     public abstract void CalculateSalary();
     public void DisplayEmployeeDetails()
     {
-        Console.WriteLine("Employee Id:"+EmployeeId);
-        Console.WriteLine("Employee Name:"+Name);
+        Console.WriteLine("Employee Id:" + EmployeeId);
+        Console.WriteLine("Employee Name:" + Name);
     }
 }
