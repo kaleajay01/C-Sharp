@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\ClassTFL\\VS Code\\DOTNET\\AdoDemo\\AdoDemo.csproj": {}
+    "D:\\ClassTFL\\VS Code\\GIT Repositories\\C-Sharp\\AdoDemo\\AdoDemo.csproj": {}
   },
   "projects": {
-    "D:\\ClassTFL\\VS Code\\DOTNET\\AdoDemo\\AdoDemo.csproj": {
+    "D:\\ClassTFL\\VS Code\\GIT Repositories\\C-Sharp\\AdoDemo\\AdoDemo.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\ClassTFL\\VS Code\\DOTNET\\AdoDemo\\AdoDemo.csproj",
+        "projectUniqueName": "D:\\ClassTFL\\VS Code\\GIT Repositories\\C-Sharp\\AdoDemo\\AdoDemo.csproj",
         "projectName": "AdoDemo",
-        "projectPath": "D:\\ClassTFL\\VS Code\\DOTNET\\AdoDemo\\AdoDemo.csproj",
+        "projectPath": "D:\\ClassTFL\\VS Code\\GIT Repositories\\C-Sharp\\AdoDemo\\AdoDemo.csproj",
         "packagesPath": "C:\\Users\\ajayk\\.nuget\\packages\\",
-        "outputPath": "D:\\ClassTFL\\VS Code\\DOTNET\\AdoDemo\\obj\\",
+        "outputPath": "D:\\ClassTFL\\VS Code\\GIT Repositories\\C-Sharp\\AdoDemo\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\ajayk\\AppData\\Roaming\\NuGet\\NuGet.Config"
