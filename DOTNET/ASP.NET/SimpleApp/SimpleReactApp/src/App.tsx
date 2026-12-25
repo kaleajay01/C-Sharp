@@ -12,6 +12,7 @@ function App(){
   //Array state 
   const [students, setStudents] = useState<Student[]>([]);
 
+  //state variable(store the values entered in the textboxes)
   const [name, setName] = useState("");
   const [city, setCity] = useState("");
 
@@ -33,6 +34,7 @@ async function addStudent(){
     return;
   }
 
+  //Create a student Object
   const student ={
     name: name,
     city: city
@@ -41,11 +43,9 @@ async function addStudent(){
   const response = await fetch("http://localhost:5117/api/students",
     {
       method: "POST",
-
       headers:{
         "content-Type":"application/json"
       },
-
       body: JSON.stringify(student)
     }
   );
@@ -53,9 +53,11 @@ async function addStudent(){
   if(response.ok){
     alert("Student added successfully");
 
+    //clear textboxes for input fields
     setName("");
     setCity("");
 
+    //refresh the existing student list and add the new student
     await getAllStudents();
   }
   else{
