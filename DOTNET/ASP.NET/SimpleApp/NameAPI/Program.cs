@@ -10,18 +10,18 @@ policy.WithOrigins("http://localhost:5173")
 .AllowAnyHeader()
 );
 
-string name = "Ajay Kale";
+// string name = "Ajay Kale";
 
-app.MapGet("/api/name", () =>
-{
-    return name;
-});
+// app.MapGet("/api/name", () =>
+// {
+//     return name;
+// });
 
-app.MapPut("/api/name/{newName}",(string newName) =>
-{
-    name = newName;
-    return name;
-});
+// app.MapPut("/api/name/{newName}",(string newName) =>
+// {
+//     name = newName;
+//     return name;
+// });
 
 List<Student> students = new List<Student>()
 {
@@ -30,11 +30,32 @@ List<Student> students = new List<Student>()
     new Student { Id = 3, Name = "Amit", City = "Jalna" }
 };
 
+int nextId = 4;
+//getAll Student
 app.MapGet("/api/students",() =>
 {
     return students;
 });
 
+//add student
+//post API
+app.MapPost("/api/students",(Student student) =>
+{
+    if(string.IsNullOrWhiteSpace(student.Name) ||
+    string.IsNullOrWhiteSpace(student.City))
+    {
+        return Results.BadRequest("Name and City are required");
+    }
+    lock (student)
+    {
+        //automatically assign next available id
+        student.Id = nextId++;
+        //add a new student object to the existing list
+        students.Add(student);
+    }
+    //return the aaded student with http status code
+    return Results.Ok(student);
+});
 
 app.Run();
 
