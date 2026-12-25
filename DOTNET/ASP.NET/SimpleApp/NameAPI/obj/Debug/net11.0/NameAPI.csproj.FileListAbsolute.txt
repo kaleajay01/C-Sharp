@@ -40,3 +40,46 @@ D:\ClassTFL\VS Code\DOTNET\ASP.NET\SimpleApp\NameAPI\obj\Debug\net11.0\NameAPI.p
 D:\ClassTFL\VS Code\DOTNET\ASP.NET\SimpleApp\NameAPI\obj\Debug\net11.0\NameAPI.genruntimeconfig.cache
 D:\ClassTFL\VS Code\DOTNET\ASP.NET\SimpleApp\NameAPI\obj\Debug\net11.0\ref\NameAPI.dll
 D:\ClassTFL\VS Code\DOTNET\ASP.NET\SimpleApp\NameAPI\obj\Debug\net11.0\NameAPI.csproj.Up2Date
+D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\bin\Debug\net11.0\appsettings.Development.json
+D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\bin\Debug\net11.0\appsettings.json
+D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\bin\Debug\net11.0\NameAPI.staticwebassets.endpoints.json
+D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\bin\Debug\net11.0\NameAPI.staticwebassets.runtime.json
+D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\bin\Debug\net11.0\NameAPI.exe
+D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\bin\Debug\net11.0\NameAPI.deps.json
+D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\bin\Debug\net11.0\NameAPI.runtimeconfig.json
+D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\bin\Debug\net11.0\NameAPI.runtimeconfig.dev.json
+D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\bin\Debug\net11.0\NameAPI.dll
+D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\bin\Debug\net11.0\NameAPI.pdb
+D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\obj\Debug\net11.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.lib.module.js
+D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\obj\Debug\net11.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.js
+D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\obj\Debug\net11.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.Config.js
+D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\obj\Debug\net11.0\HotReload\browser-tools-key.public.json
+D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\obj\Debug\net11.0\HotReload\browser-tools-key.private.json
+D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\obj\Debug\net11.0\rpswa.dswa.cache.json
+D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\obj\Debug\net11.0\NameAPI.GeneratedMSBuildEditorConfig.editorconfig
+D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\obj\Debug\net11.0\NameAPI.AssemblyInfoInputs.cache
+D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\obj\Debug\net11.0\NameAPI.AssemblyInfo.cs
+D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\obj\Debug\net11.0\NameAPI.csproj.CoreCompileInputs.cache
+D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\obj\Debug\net11.0\NameAPI.MvcApplicationPartsAssemblyInfo.cache
+D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\obj\Debug\net11.0\NameAPI.sourcelink.json
+D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\obj\Debug\net11.0\rjimswa.dswa.cache.json
+D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\obj\Debug\net11.0\rjsmrazor.dswa.cache.json
+D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\obj\Debug\net11.0\rjsmcshtml.dswa.cache.json
+D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\obj\Debug\net11.0\jsmodules\jsmodules.build.manifest.json
+D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\obj\Debug\net11.0\scopedcss\scopedcss.cache
+D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\obj\Debug\net11.0\scopedcss\bundle\NameAPI.styles.css
+D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\obj\Debug\net11.0\compressed\3agpxdnuon-{0}-rjdcloqhyr-rjdcloqhyr.gz
+D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\obj\Debug\net11.0\compressed\e0sulmyqvn-{0}-4lxtwoyxla-4lxtwoyxla.gz
+D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\obj\Debug\net11.0\compressed\r1dcpu7sop-{0}-j1ysqm8v3j-j1ysqm8v3j.gz
+D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\obj\Debug\net11.0\compressed\7u6lrvfvvy-{0}-s4lgjzma9z-s4lgjzma9z.gz
+D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\obj\Debug\net11.0\staticwebassets.build.json
+D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\obj\Debug\net11.0\staticwebassets.build.json.cache
+D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\obj\Debug\net11.0\staticwebassets.development.json
+D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\obj\Debug\net11.0\staticwebassets.build.endpoints.json
+D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\obj\Debug\net11.0\swae.build.ex.cache
+D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\obj\Debug\net11.0\NameAPI.dll
+D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\obj\Debug\net11.0\refint\NameAPI.dll
+D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\obj\Debug\net11.0\NameAPI.pdb
+D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\obj\Debug\net11.0\NameAPI.genruntimeconfig.cache
+D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\obj\Debug\net11.0\ref\NameAPI.dll
+D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\obj\Debug\net11.0\NameAPI.csproj.Up2Date
