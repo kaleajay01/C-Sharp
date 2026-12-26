@@ -16,6 +16,7 @@ function App(){
   const [name, setName] = useState("");
   const [city, setCity] = useState("");
   const [editId, setEditId] = useState(0);
+  const [search, setSearch] = useState("");
 
   //get all students
   async function getAllStudents() {
@@ -127,22 +128,23 @@ async function updateStudent(){
   }
 }
 
+//search the student
+const filterStudent = students.filter((student)=>{
+  return student.name.toLowerCase().includes(search.toLowerCase()) || student.city.toLowerCase().includes(search.toLowerCase());
+});
+
 useEffect(() =>{
   getAllStudents();
 }, []);
 
 return (
   <>
-    <input
-      placeholder="Enter Name"
-      value={name}
-      onChange={(e) => setName(e.target.value)}
+    <input placeholder="Enter Name"
+      value={name} onChange={(e) => setName(e.target.value)}
     />
 
-    <input
-      placeholder="Enter City"
-      value={city}
-      onChange={(e) => setCity(e.target.value)}
+    <input placeholder="Enter City"
+      value={city} onChange={(e) => setCity(e.target.value)}
     />
 
     <br />
@@ -154,24 +156,33 @@ return (
     <button onClick={updateStudent} disabled={editId === 0}>
       Update Student
     </button>
+    <br/>
 
-    <h2>Student List</h2>
+    <input type="text" placeholder="Search by name or city" value={search} onChange={(e) => setSearch(e.target.value)}/>
+    
+      <h2>Student List</h2>
 
-    {students.map((student) => (
-      <p key={student.id}>
+      //count the total students
+      <p> Total Students: {students.length}</p>
+      //count the searched student
+      <p>Matching Students: {filterStudent.length}</p>
 
-        {student.id} - {student.name} - {student.city}
+      //
+      {filterStudent.map((student) => (
+        <p key={student.id}>
 
-        <button onClick={() => editStudent(student)}>
-          Edit
-        </button>
+          {student.id} - {student.name} - {student.city}
 
-        <button onClick={() => deleteStudent(student.id)}>
-          Delete
-        </button>
+          <button onClick={() => editStudent(student)}>
+            Edit
+          </button>
 
-      </p>
-    ))}
+          <button onClick={() => deleteStudent(student.id)}>
+            Delete
+          </button>
+
+        </p>
+      ))}
   </>
 );
 }
