@@ -57,6 +57,54 @@ app.MapPost("/api/students",(Student student) =>
     return Results.Ok(student);
 });
 
+//Delete student by ID
+app.MapDelete("/api/students/{id}", (int id) =>
+{
+    lock (students)
+    {
+        //find the student
+        Student? student = students.Find(s => s.Id == id);
+
+        //check student availability
+        if(student == null)
+        {
+            return Results.NotFound("Student not found");
+        }
+        
+        //remove student
+        students.Remove(student);
+
+        return Results.Ok("Student deleted succesfully");
+    }
+});
+
+//Update Student Detail
+app.MapPut("/api/students/{id}",(int id, Student student) =>
+{
+    lock (student)
+    {
+
+        //find the existing student
+        Student? existingStudent = students.Find(s => s.Id == id);
+
+        if(existingStudent == null)
+        {
+            return Results.NotFound("Student not Found");
+        }
+
+        if(string.IsNullOrWhiteSpace(student.Name) || string.IsNullOrWhiteSpace(student.City))
+        {
+            return Results.BadRequest("Name and City required");
+        }
+        
+        //update student details
+        existingStudent.Name = student.Name;
+        existingStudent.City =student.City;
+
+        return Results.Ok(existingStudent);
+    }
+});
+
 app.Run();
 
 public class Student

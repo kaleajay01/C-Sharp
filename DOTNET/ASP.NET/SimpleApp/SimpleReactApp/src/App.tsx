@@ -15,6 +15,7 @@ function App(){
   //state variable(store the values entered in the textboxes)
   const [name, setName] = useState("");
   const [city, setCity] = useState("");
+  const [editId, setEditId] = useState(0);
 
   //get all students
   async function getAllStudents() {
@@ -65,14 +66,73 @@ async function addStudent(){
   }
 }
 
+//This function accepts a student ID of type number(Function Parameter)
+async function deleteStudent(id: number){
+  const response = await fetch("http://localhost:5117/api/students/" + id,{
+    method: "DELETE"
+  }
+);
+
+if(response.ok){
+  alert("Studetn deleted seccessfully");
+
+  await getAllStudents();
+}
+else{
+  alert("Student could not be deleted");
+}
+}
+
+//create editStudent() function
+function editStudent(student: Student) {
+  setEditId(student.id);
+  setName(student.name);
+  setCity(student.city);
+}
+
+//update student
+async function updateStudent(){
+  if(name.trim() === "" || city.trim() === ""){
+    alert("Enter name and city");
+    return;
+  }
+
+  const student = {
+    name: name,
+    city: city
+  };
+
+  const response = await fetch(
+    "http://localhost:5117/api/students/" + editId,{
+      method: "PUT",
+
+      headers:{
+        "Content-Type": "application/json"
+      },
+      body: JSON.stringify(student)
+    }
+  );
+
+  if(response.ok){
+    alert("Student updated successfully");
+
+    setName("");
+    setCity("");
+    setEditId(0);
+
+    await getAllStudents();
+  }
+  else{
+    alert("Failed to update student");
+  }
+}
+
 useEffect(() =>{
   getAllStudents();
 }, []);
 
 return (
   <>
-    <h1>Student Management System</h1>
-
     <input
       placeholder="Enter Name"
       value={name}
@@ -85,13 +145,31 @@ return (
       onChange={(e) => setCity(e.target.value)}
     />
 
-    <button onClick={addStudent}>Add Student</button>
+    <br />
+
+    <button onClick={addStudent} disabled={editId !== 0}>
+      Add Student
+    </button>
+
+    <button onClick={updateStudent} disabled={editId === 0}>
+      Update Student
+    </button>
 
     <h2>Student List</h2>
 
     {students.map((student) => (
       <p key={student.id}>
+
         {student.id} - {student.name} - {student.city}
+
+        <button onClick={() => editStudent(student)}>
+          Edit
+        </button>
+
+        <button onClick={() => deleteStudent(student.id)}>
+          Delete
+        </button>
+
       </p>
     ))}
   </>
