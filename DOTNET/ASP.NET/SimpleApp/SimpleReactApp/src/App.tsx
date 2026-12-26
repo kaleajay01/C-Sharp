@@ -17,6 +17,7 @@ function App(){
   const [city, setCity] = useState("");
   const [editId, setEditId] = useState(0);
   const [search, setSearch] = useState("");
+  const [selectedStudent, setSelectedStudent] = useState<Student | null>(null);
 
   //get all students
   async function getAllStudents() {
@@ -128,6 +129,22 @@ async function updateStudent(){
   }
 }
 
+//get Student by id
+async function getStudentById(id: number)
+{
+  const response = await fetch("http://localhost:5117/api/students/" +id);
+
+  if(response.ok){
+    const data = await response.json();
+
+    setSelectedStudent(data);
+  }
+  else{
+    setSelectedStudent(null);
+    alert("Unable to retrieve student");
+  }
+}
+
 //search the student
 const filterStudent = students.filter((student)=>{
   return student.name.toLowerCase().includes(search.toLowerCase()) || student.city.toLowerCase().includes(search.toLowerCase());
@@ -156,21 +173,21 @@ return (
     <button onClick={updateStudent} disabled={editId === 0}>
       Update Student
     </button>
-    <br/>
-
-    <input type="text" placeholder="Search by name or city" value={search} onChange={(e) => setSearch(e.target.value)}/>
-    
+    <br/>    
       <h2>Student List</h2>
 
-      {/* count the total students */}
-      <p> Total Students: {students.length}</p>
-      {/* count the searched student */}
-      <p>Matching Students: {filterStudent.length}</p>
+      <input placeholder="Search by name or city"
+        value={search} onChange={(e) => setSearch(e.target.value)}
+      />
 
       {filterStudent.map((student) => (
         <p key={student.id}>
 
           {student.id} - {student.name} - {student.city}
+
+          <button onClick={() => getStudentById(student.id)}>
+            View Details
+          </button>
 
           <button onClick={() => editStudent(student)}>
             Edit
@@ -179,9 +196,22 @@ return (
           <button onClick={() => deleteStudent(student.id)}>
             Delete
           </button>
-
         </p>
       ))}
+
+      {/* selected student info */}
+      {/* Conditional Rendering using the Logical AND operator */}
+      {selectedStudent !== null && (
+      <div>
+        <h2>Student Details</h2>
+        <p>Id: {selectedStudent.id}</p>
+        <p>Name: {selectedStudent.name}</p>
+        <p>City: {selectedStudent.city}</p>
+        <button onClick={() => setSelectedStudent(null)}>
+          Close
+        </button>
+      </div>
+)}
   </>
 );
 }

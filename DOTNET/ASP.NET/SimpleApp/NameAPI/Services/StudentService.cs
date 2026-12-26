@@ -118,4 +118,17 @@ public class StudentService
             return true;
         }
     }
+
+    //get Student By Id
+    public Student? GetStudentById(int id)
+    {
+        lock (fileLock)
+        {
+            List<Student> students = ReadStudents();
+
+            Student? student = students.Find(s => s.Id == id);
+
+            return student;
+        }
+    }
 }

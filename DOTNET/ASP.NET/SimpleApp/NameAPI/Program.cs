@@ -74,6 +74,18 @@ app.MapDelete("/api/students/{id}",
     return Results.Ok("Student deleted successfully");
 });
 
+//get Student by ID
+app.MapGet("/api/students/{id}",(int id, StudentService service) =>
+{
+    Student? student = service.GetStudentById(id);
+
+    if(student == null)
+    {
+        return Results.NotFound("Student not found");
+    }
+    return Results.Ok(student);
+});
+
 // string name = "Ajay Kale";
 
 // app.MapGet("/api/name", () =>
