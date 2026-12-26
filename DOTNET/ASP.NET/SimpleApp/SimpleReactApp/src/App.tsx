@@ -162,12 +162,11 @@ return (
     
       <h2>Student List</h2>
 
-      //count the total students
+      {/* count the total students */}
       <p> Total Students: {students.length}</p>
-      //count the searched student
+      {/* count the searched student */}
       <p>Matching Students: {filterStudent.length}</p>
 
-      //
       {filterStudent.map((student) => (
         <p key={student.id}>
 

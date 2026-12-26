@@ -83,3 +83,4 @@ D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\ob
 D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\obj\Debug\net11.0\NameAPI.genruntimeconfig.cache
 D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\obj\Debug\net11.0\ref\NameAPI.dll
 D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\obj\Debug\net11.0\NameAPI.csproj.Up2Date
+D:\ClassTFL\VS Code\GIT Repositories\C-Sharp\DOTNET\ASP.NET\SimpleApp\NameAPI\bin\Debug\net11.0\students.json
