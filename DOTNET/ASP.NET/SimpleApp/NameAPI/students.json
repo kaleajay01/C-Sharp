@@ -8,5 +8,10 @@
     "Id": 2,
     "Name": "Rahul",
     "City": "Mumbai"
+  },
+  {
+    "Id": 3,
+    "Name": "Ajay King",
+    "City": "Chhatrapti Sambhajinagar"
   }
 ]
