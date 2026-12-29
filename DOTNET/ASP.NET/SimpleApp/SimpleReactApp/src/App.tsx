@@ -11,16 +11,15 @@ import {
 import StudentForm from "./Components/StudentForm";
 import StudentList from "./Components/StudentList";
 import StudentDetails from "./Components/StudentDetails";
+import { Student } from "./Models/Student";
 
 function App() {
   // State variables
-  const [students, setStudents] = useState([]);
-  const [name, setName] = useState("");
+  const [students, setStudents] = useState<Student[]>([]);  const [name, setName] = useState("");
   const [city, setCity] = useState("");
   const [editId, setEditId] = useState(0);
   const [search, setSearch] = useState("");
-  const [selectedStudent, setSelectedStudent] = useState(null);
-
+  const [selectedStudent, setSelectedStudent] = useState<Student | null>(null);
   // GET All Students
   async function loadStudents() {
     try {
@@ -32,7 +31,7 @@ function App() {
   }
 
   // GET Student By ID
-  async function handleViewStudent(id) {
+  async function handleViewStudent(id: number) {
     try {
       const data = await getStudentById(id);
 
@@ -74,7 +73,7 @@ function App() {
   }
 
   // Edit Student
-  function handleEditStudent(student) {
+  function handleEditStudent(student: Student) {
     setEditId(student.id);
     setName(student.name);
     setCity(student.city);
@@ -111,7 +110,7 @@ function App() {
   }
 
   // Delete Student
-  async function handleDeleteStudent(id) {
+  async function handleDeleteStudent(id: number) {
     const confirmDelete = window.confirm("Do you want to delete this student?");
     if (!confirmDelete) {
       return;
